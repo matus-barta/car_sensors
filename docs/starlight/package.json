@@ -2,7 +2,7 @@
 	"name": "starlight",
 	"version": "0.0.1",
 	"private": true,
-	"packageManager": "pnpm@12.27.0",
+	"packageManager": "pnpm@12.29.0",
 	"engines": {
 		"node": ">=24",
 		"pnpm": ">=11"
@@ -24,7 +24,7 @@
 	},
 	"dependencies": {
 		"@astrojs/markdown-remark": "^7.3.1",
-		"@astrojs/markdown-satteri": "^0.4.2",
+		"@astrojs/markdown-satteri": "^0.5.0",
 		"@astrojs/starlight": "^0.43.0",
 		"astro": "^7.3.5",
 		"astro-mermaid": "^2.1.0",
@@ -35,7 +35,7 @@
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.10",
-		"rumdl": "^0.3.0",
+		"rumdl": "^0.4.0",
 		"typescript": "^6.0.3"
 	}
 }
